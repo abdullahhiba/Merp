@@ -4,14 +4,9 @@
 
 **An AI assistant for Windows that you can type or talk to, and that does the work on your PC for you.**
 
-[![Version](https://img.shields.io/github/v/release/abdullahhiba/Merp?label=version&color=2563eb)](https://github.com/abdullahhiba/Merp/releases/latest)
-![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-2563eb)
-![25 languages](https://img.shields.io/badge/languages-25-2563eb)
-[![License: GPL v3](https://img.shields.io/badge/license-GPL%20v3-2563eb)](LICENSE)
-
 ### [⬇ Download Merp 1.3.2](https://github.com/abdullahhiba/Merp/releases/latest/download/Merp.1.3.2.zip)
 
-Free · Windows 10 and 11 (64-bit) · about 134 MB
+Free · Windows 10 and 11 (64-bit) · about 134 MB · 25 languages · [GPL v3](LICENSE)
 
 [Installation](#installation) · [Video tutorial](#video-tutorial) · [Features](#features) · [Usage](#usage) · [Privacy](#privacy) · [Troubleshooting](#troubleshooting)
 
