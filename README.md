@@ -8,7 +8,7 @@
 
 Free · Windows 10 and 11 (64-bit) · about 134 MB · 25 languages · [GPL v3](LICENSE)
 
-[Installation](#installation) · [Video tutorial](#video-tutorial) · [Features](#features) · [Usage](#usage) · [Privacy](#privacy) · [Troubleshooting](#troubleshooting)
+[Installation](#installation) · [Features](#features) · [Privacy](#privacy) · [Troubleshooting](#troubleshooting)
 
 </div>
 
@@ -39,14 +39,6 @@ Merp opens apps and games, finds files, writes documents, sends messages, sets r
 | **Internet** | Needed for answers |
 | **Microphone** | Only for talking to Merp |
 
-## Video tutorial
-
-How to get your free Gemini key, in under 30 seconds. Click the picture for the video with sound.
-
-[![How to get a free Gemini key](tutorial.gif)](https://github.com/abdullahhiba/Merp/blob/main/Get%20a%20Gemini%20key.mp4)
-
-The same video is in Merp: click **Watch how** next to the key box.
-
 ## Features
 
 - **Voice control.** Say "Hey Merp", or choose your own wake word. Merp answers out loud, and you can talk over it to interrupt.
@@ -59,33 +51,7 @@ The same video is in Merp: click **Watch how** next to the key box.
 - **PC health and screen time.** A health score, clean-up tools, and a weekly look at the apps you use.
 - **Yours to style.** Ten themes, fonts, sizes, corners and glow, in 25 languages.
 
-## Usage
-
-| To do this | Do this |
-|---|---|
-| Type to Merp | Write in the **Main** tab and press Enter |
-| Talk to Merp | Turn on **Merp Pro** in Settings, then say "Hey Merp" and what you want |
-| Ask about a file | Paste it with Ctrl+V, or drag it into the chat |
-| Turn on Bolt | Turn on **Enable Bolt (robot)** in Settings. It needs Merp Pro |
-| Cheer Bolt up | Move the mouse gently over its head, or say sorry |
-| Find any option | Press Ctrl+K |
-| Cancel | Press **Stop** in the window at the top of the screen |
-| Stop Merp while it plays a game | Press Esc |
-
-### Things to say
-
-```text
-Hey Merp, open Brave
-Hey Merp, change my theme to the green one
-Hey Merp, turn on gaming mode and open Roblox
-Hey Merp, remind me at 6 to call mom
-Hey Merp, open Notepad and write a poem
-Hey Merp, text Sam on Discord: I'll be there in 5 minutes
-Hey Merp, make a Word file about volcanoes
-Hey Merp, check this file for viruses
-```
-
-### Good to know
+## Good to know
 
 - Merp controls your PC and can make mistakes. Check anything important yourself.
 - Messages Merp sends in your apps really go to that person, so say clearly who they're for.
