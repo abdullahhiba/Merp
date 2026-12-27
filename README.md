@@ -4,7 +4,7 @@
 
 **An AI assistant for Windows that you can type or talk to, and that does the work on your PC for you.**
 
-### [⬇ Download Merp 1.3.2](https://github.com/abdullahhiba/Merp/releases/latest/download/Merp.1.3.2.zip)
+### [⬇ Download Merp 2.0](https://github.com/abdullahhiba/Merp/releases/latest/download/Merp.2.0.zip)
 
 Free · Windows 10 and 11 (64-bit) · about 134 MB · 25 languages · [GPL v3](LICENSE)
 
@@ -20,9 +20,9 @@ Merp opens apps and games, finds files, writes documents, sends messages, sets r
 
 ## Installation
 
-1. **Download** [Merp 1.3.2](https://github.com/abdullahhiba/Merp/releases/latest/download/Merp.1.3.2.zip).
+1. **Download** [Merp 2.0](https://github.com/abdullahhiba/Merp/releases/latest/download/Merp.2.0.zip).
 2. **Extract it:** right-click the downloaded file, choose **Extract All**, then **Extract**.
-3. **Install it:** open **Merp 1.3.2** in the new folder and follow the steps.
+3. **Install it:** open **Merp 2.0** in the new folder and follow the steps.
 4. **Add your free key:** click **Get a free key** in Merp, create a key on Google's page, paste it into Merp and click **Save key**.
 
 > [!NOTE]
@@ -47,9 +47,12 @@ Merp opens apps and games, finds files, writes documents, sends messages, sets r
 - **Understands your files.** Paste or drop in up to 10 pictures, videos or other files, 100 MB each.
 - **Changes itself when you ask.** "Change my theme to the green one", "turn on emojis", "what are your settings?"
 - **Bolt.** A little robot that lives on your taskbar, with moods, feelings and a friendship that grows.
-- **Gaming mode.** Your games in one place, live meters, and one button that silences notifications, closes background programs and gives your game more power.
+- **Gaming mode.** Your games in one place, live meters, and one button that silences notifications, closes background programs and gives your game more power. It can also turn on by itself when you start a game.
+- **Game overlay.** FPS, ping and more on top of your game. You choose its size, its place and what it shows. It works in windowed and borderless games.
+- **Tidies messy folders.** Say "tidy up my downloads folder" and every kind of file gets its own folder. Undo puts everything back.
+- **Searches websites.** Merp opens the site and types into its search bar for you.
 - **PC health and screen time.** A health score, clean-up tools, and a weekly look at the apps you use.
-- **Yours to style.** Ten themes, fonts, sizes, corners and glow, in 25 languages.
+- **Yours to style.** Ten themes, fonts, sizes, corners and glow, tabs you can make wider or narrower, and 25 languages.
 
 ## Good to know
 
