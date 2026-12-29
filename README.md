@@ -46,13 +46,14 @@ Merp opens apps and games, finds files, writes documents, sends messages, sets r
 - **Finishes bigger tasks.** It makes a plan, works through it and checks the result. It can make Word, Excel and PDF files, or talk with a friend on Discord and wait for the replies.
 - **Understands your files.** Paste or drop in up to 10 pictures, videos or other files, 100 MB each.
 - **Changes itself when you ask.** "Change my theme to the green one", "turn on emojis", "what are your settings?"
-- **Bolt.** A little robot that lives on your taskbar, with moods, feelings and a friendship that grows.
+- **Writes programs.** Merp codes in any language, builds a whole app from nothing, tests it and fixes its mistakes.
+- **Bolt.** A little robot that lives on your taskbar, with moods, feelings and a friendship that grows. Dress it up with 17 colors, 20 things for its head, 8 auras and 9 trails.
 - **Gaming mode.** Your games in one place, live meters, and one button that silences notifications, closes background programs and gives your game more power. It can also turn on by itself when you start a game.
 - **Game overlay.** FPS, ping and more on top of your game. You choose its size, its place and what it shows. It works in windowed and borderless games.
 - **Tidies messy folders.** Say "tidy up my downloads folder" and every kind of file gets its own folder. Undo puts everything back.
 - **Searches websites.** Merp opens the site and types into its search bar for you.
-- **PC health and screen time.** A health score, clean-up tools, and a weekly look at the apps you use.
-- **Yours to style.** Ten themes, fonts, sizes, corners and glow, tabs you can make wider or narrower, and 25 languages.
+- **PC health and screen time.** A health score, clean-up tools, a daily limit, and a look at the apps you use.
+- **Yours to style.** 26 themes, fonts, sizes, corners and glow, a menu you can resize or close, and 25 languages.
 
 ## Good to know
 
